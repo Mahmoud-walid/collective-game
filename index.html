@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة جمع العناصر</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+            color: white;
+            min-height: 100vh;
+        }
+
+        .game-container {
+            background: rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .instructions {
+            text-align: center;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+
+        .instructions h2 {
+            margin: 0 0 15px 0;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .instructions p {
+            margin: 10px 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .control-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .control-item:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        canvas {
+            border: 3px solid rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        canvas:hover {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            opacity: 0.8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="instructions">
+            <h2>🎮 لعبة جمع العناصر</h2>
+            <p>اجمع أكبر عدد من الكنوز الذهبية وتجنب العقبات الحمراء!</p>
+            <div class="controls">
+                <div class="control-item">⬅️➡️⬆️⬇️ الأسهم للحركة</div>
+                <div class="control-item">🏆 10 نقاط لكل كنز</div>
+                <div class="control-item">⚠️ تجنب العقبات الحمراء</div>
+                <div class="control-item">⏰ 60 ثانية للعب</div>
+                <div class="control-item">⌨️ مسافة لإعادة اللعب</div>
+            </div>
+        </div>
+        <div id="game-container"></div>
+        <div class="footer">
+            <p>استمتع باللعب! 🎮</p>
+        </div>
+    </div>
+    <div style="display: flex;">
+        <div id="game-container"></div>
+        <div id="chat-container" style="width:250px; margin-right:20px;">
+            <div id="chat-messages"
+                style="height:400px; overflow-y:auto; background:#222; color:#fff; padding:10px; border-radius:8px;">
+            </div>
+            <input id="chat-input" type="text" style="width:100%; margin-top:10px;" placeholder="اكتب رسالة..." />
+        </div>
+    </div>
+
+    <!-- تحميل ملف اللعبة -->
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

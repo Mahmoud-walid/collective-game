@@ -1,0 +1,26 @@
+{
+  "name": "phaser-games-projects",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc",
+    "start": "npx serve src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "phaser": "^3.90.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.6"
+  },
+  "dependencies": {
+    "@netlify/functions": "^4.2.1",
+    "ably": "^2.11.0",
+    "dotenv": "^17.2.1",
+    "socket.io-client": "^4.8.1"
+  }
+}
